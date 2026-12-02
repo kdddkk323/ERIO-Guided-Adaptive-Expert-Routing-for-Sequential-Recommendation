@@ -1,0 +1,15 @@
+# ERIO-Guided Adaptive Expert Routing (WEMaTr4Rec) — requirements
+# Verified from `grep` of every file in this source tree. Only three
+# third-party packages are used; the rest are stdlib or local modules
+# (wematr4rec.py, aar.py).
+#
+# NOTE: versions below are conservative *lower bounds* (works-with floors),
+# not the exact versions tested on the original run host. For full
+# reproducibility, pin to the versions in your working environment.
+
+# --- core (model + experiments) ---
+numpy>=1.24
+torch>=2.0
+
+# --- figure generation (analysis/ only) ---
+matplotlib>=3.7
